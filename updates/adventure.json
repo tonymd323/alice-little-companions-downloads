@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "packageName": "local.family.alice_companions.adventure",
-  "version": "0.28.1",
-  "versionCode": 53,
-  "sizeBytes": 216800541,
-  "sha256": "8296b35e91601f73aa5fb4fbe36c3a67c00125716ae458d2f549376eefd740f6",
-  "url": "https://github.com/tonymd323/alice-little-companions-downloads/releases/download/adventure-v0.28.1+53/alice-adventure-0.28.1+53-android.apk"
+  "version": "0.29.0",
+  "versionCode": 54,
+  "sizeBytes": 216925553,
+  "sha256": "3c0629d7da2f0f9c84401c99997ccb2008ea0de796f137f65013566e6714539f",
+  "url": "https://github.com/tonymd323/alice-little-companions-downloads/releases/download/adventure-v0.29.0+54/alice-adventure-0.29.0+54-android.apk"
 }
